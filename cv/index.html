@@ -8,18 +8,95 @@
     <title>Ashirbad Padhan | CV</title>
 
     <script>
-    if (localStorage.getItem("theme") === "dark") {
-        document.documentElement.classList.add("dark");
-    }
-</script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark");
+        }
+    </script>
 
-<link rel="stylesheet" href="/assets/css/style.css">
-<script defer src="/assets/js/main.js"></script>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script defer src="/assets/js/main.js"></script>
+
+    <style>
+        .cv-download {
+            margin: 24px 0 34px;
+            padding: 20px 22px;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            background: var(--page-bg);
+        }
+
+        .cv-download p {
+            margin-bottom: 14px;
+        }
+
+        .cv-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .cv-button,
+        .cv-button:visited {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 16px;
+            border: 1px solid var(--heading-color);
+            border-radius: 7px;
+            color: var(--heading-color);
+            background: transparent;
+            text-decoration: none;
+            font-weight: 600;
+            transition:
+                background 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .cv-button:hover {
+            background: var(--heading-color);
+            color: var(--card-bg);
+            transform: translateY(-1px);
+        }
+
+        .cv-section {
+            padding: 28px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .cv-section:last-child {
+            border-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .cv-section h2 {
+            margin-top: 0;
+        }
+
+        .cv-entry {
+            margin-bottom: 24px;
+        }
+
+        .cv-entry:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .cv-buttons {
+                flex-direction: column;
+            }
+
+            .cv-button {
+                width: 100%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
 <header>
+
     <div><b>Ashirbad Padhan</b></div>
 
     <nav>
@@ -30,7 +107,13 @@
         <a href="/cv/">CV</a>
     </nav>
 
-    <button id="theme" aria-label="Toggle dark mode">🌓</button>
+    <button id="theme"
+            type="button"
+            aria-label="Toggle dark mode"
+            title="Toggle dark mode">
+        🌓
+    </button>
+
 </header>
 
 <main>
@@ -39,43 +122,91 @@
 
         <h1>Brief Curriculum Vitae</h1>
 
-        <h2>Academic Appointments</h2>
+        <div class="cv-download">
 
-        <p>
-            <strong>Postdoctoral Researcher</strong><br>
-            CNRS–Laboratoire de Physique Théorique, Toulouse, France<br>
-            2024–present<br>
-            Advisor: Dr. Nicolas Laflorencie
-        </p>
+            <p>
+                A complete version of my curriculum vitae is available as a PDF.
+            </p>
 
-        <p>
-            <strong>Senior Project Associate</strong><br>
-            National Institute of Science Education and Research, Bhubaneswar, India<br>
-            2023–2024<br>
-            Advisor: Prof. Tapan Mishra
-        </p>
+            <div class="cv-buttons">
 
-        <h2>Education</h2>
+                <a class="cv-button"
+                   href="/assets/cv/Ashirbad_Padhan_CV.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Full CV
+                </a>
 
-        <p>
-            <strong>Ph.D. in Physics</strong><br>
-            Indian Institute of Technology Guwahati, India<br>
-            2019–2024<br>
-            Thesis: <em>Interaction and disorder effects on topology in one-dimensional lattices</em><br>
-            Advisors: Prof. Kanhaiya Pandey and Prof. Tapan Mishra
-        </p>
+                <a class="cv-button"
+                   href="/assets/cv/Ashirbad_Padhan_CV.pdf"
+                   download>
+                    Download CV
+                </a>
 
-        <p>
-            <strong>M.Sc. in Physics</strong><br>
-            Central University of Punjab, India<br>
-            2016–2018
-        </p>
+            </div>
 
-        <p>
-            <strong>B.Sc. in Physics</strong><br>
-            Sambalpur University, India<br>
-            2013–2016
-        </p>
+        </div>
+
+        <section class="cv-section">
+
+            <h2>Academic Appointments</h2>
+
+            <div class="cv-entry">
+                <p>
+                    <strong>Postdoctoral Researcher</strong><br>
+                    CNRS–Laboratoire de Physique Théorique, Toulouse, France<br>
+                    2024–present<br>
+                    Advisor: Dr. Nicolas Laflorencie
+                </p>
+            </div>
+
+            <div class="cv-entry">
+                <p>
+                    <strong>Senior Project Associate</strong><br>
+                    National Institute of Science Education and Research,
+                    Bhubaneswar, India<br>
+                    2023–2024<br>
+                    Advisor: Prof. Tapan Mishra
+                </p>
+            </div>
+
+        </section>
+
+        <section class="cv-section">
+
+            <h2>Education</h2>
+
+            <div class="cv-entry">
+                <p>
+                    <strong>Ph.D. in Physics</strong><br>
+                    Indian Institute of Technology Guwahati, India<br>
+                    2019–2024<br>
+                    Thesis:
+                    <em>
+                        Interaction and disorder effects on topology in
+                        one-dimensional lattices
+                    </em><br>
+                    Advisors: Prof. Kanhaiya Pandey and Prof. Tapan Mishra
+                </p>
+            </div>
+
+            <div class="cv-entry">
+                <p>
+                    <strong>M.Sc. in Physics</strong><br>
+                    Central University of Punjab, India<br>
+                    2016–2018
+                </p>
+            </div>
+
+            <div class="cv-entry">
+                <p>
+                    <strong>B.Sc. in Physics</strong><br>
+                    Sambalpur University, India<br>
+                    2013–2016
+                </p>
+            </div>
+
+        </section>
 
     </div>
 
