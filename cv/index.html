@@ -29,12 +29,6 @@
             margin-bottom: 14px;
         }
 
-        .cv-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
         .cv-button,
         .cv-button:visited {
             display: inline-flex;
@@ -82,10 +76,6 @@
         }
 
         @media (max-width: 600px) {
-            .cv-buttons {
-                flex-direction: column;
-            }
-
             .cv-button {
                 width: 100%;
             }
@@ -128,22 +118,12 @@
                 A complete version of my curriculum vitae is available as a PDF.
             </p>
 
-            <div class="cv-buttons">
-
-                <a class="cv-button"
-                   href="/assets/cv/CV.pdf"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Full CV
-                </a>
-
-                <a class="cv-button"
-                   href="/assets/cv/CV.pdf"
-                   download>
-                    Download CV
-                </a>
-
-            </div>
+            <a class="cv-button"
+               href="/assets/cv/CV.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Full CV
+            </a>
 
         </div>
 
